@@ -1,0 +1,439 @@
+If,Then,Support,Confidence,Lift
+12 Angry Men,Billa,0.01,0.13,1.39
+Billa,12 Angry Men,0.01,0.11,1.39
+12 Angry Men,Pulp Fiction,0.02,0.22,1.23
+Pulp Fiction,12 Angry Men,0.02,0.09,1.23
+12 Angry Men,The Dark Knight,0.02,0.31,1.31
+The Dark Knight,12 Angry Men,0.02,0.1,1.31
+12 Angry Men,The Intouchables,0.01,0.17,1.34
+The Intouchables,12 Angry Men,0.01,0.1,1.34
+12 Angry Men,The Lord of the Rings: The Fellowship of the Ring,0.02,0.2,1.14
+The Lord of the Rings: The Fellowship of the Ring,12 Angry Men,0.02,0.09,1.14
+12 Angry Men,The Lord of the Rings: The Return of the King,0.01,0.18,1.02
+The Lord of the Rings: The Return of the King,12 Angry Men,0.01,0.08,1.02
+12 Angry Men,The Silence of the Lambs,0.01,0.19,1.18
+The Silence of the Lambs,12 Angry Men,0.01,0.09,1.18
+Back to the Future,Billa,0.01,0.16,1.66
+Billa,Back to the Future,0.01,0.13,1.66
+Back to the Future,Pulp Fiction,0.01,0.18,0.99
+Pulp Fiction,Back to the Future,0.01,0.08,0.99
+Back to the Future,The Dark Knight,0.03,0.32,1.36
+The Dark Knight,Back to the Future,0.03,0.11,1.36
+Back to the Future,The Intouchables,0.02,0.22,1.69
+The Intouchables,Back to the Future,0.02,0.13,1.69
+Back to the Future,The Lord of the Rings: The Fellowship of the Ring,0.02,0.26,1.47
+The Lord of the Rings: The Fellowship of the Ring,Back to the Future,0.02,0.11,1.47
+Back to the Future,The Lord of the Rings: The Return of the King,0.02,0.22,1.28
+The Lord of the Rings: The Return of the King,Back to the Future,0.02,0.1,1.28
+Back to the Future,The Pianist,0.01,0.15,1.52
+The Pianist,Back to the Future,0.01,0.12,1.52
+Back to the Future,The Silence of the Lambs,0.02,0.23,1.41
+The Silence of the Lambs,Back to the Future,0.02,0.11,1.41
+Back to the Future,Whiplash,0.01,0.19,1.42
+Whiplash,Back to the Future,0.01,0.11,1.42
+Billa,Casablanca,0.01,0.11,1.33
+Casablanca,Billa,0.01,0.13,1.33
+Billa,Comedy nights with Kapil,0.01,0.12,1.8
+Comedy nights with Kapil,Billa,0.01,0.17,1.8
+Billa,Pulp Fiction,0.02,0.23,1.27
+Pulp Fiction,Billa,0.02,0.12,1.27
+Billa,The Dark Knight,0.04,0.37,1.57
+The Dark Knight,Billa,0.04,0.15,1.57
+Billa,The Intouchables,0.02,0.25,1.91
+The Intouchables,Billa,0.02,0.18,1.91
+Billa,The Lion King,0.02,0.17,2.46
+The Lion King,Billa,0.02,0.24,2.46
+Billa,The Lord of the Rings: The Fellowship of the Ring,0.03,0.29,1.67
+The Lord of the Rings: The Fellowship of the Ring,Billa,0.03,0.16,1.67
+Billa,The Lord of the Rings: The Return of the King,0.02,0.2,1.17
+The Lord of the Rings: The Return of the King,Billa,0.02,0.11,1.17
+Billa,The Lord of the rings,0.02,0.17,2.44
+The Lord of the rings,Billa,0.02,0.23,2.44
+Billa,The Pianist,0.01,0.14,1.48
+The Pianist,Billa,0.01,0.14,1.48
+Billa,The Shawshank Redemption,0.01,0.11,1.26
+The Shawshank Redemption,Billa,0.01,0.12,1.26
+Billa,The Silence of the Lambs,0.02,0.24,1.46
+The Silence of the Lambs,Billa,0.02,0.14,1.46
+Billa,Whiplash,0.01,0.15,1.14
+Whiplash,Billa,0.01,0.11,1.14
+Billa,inception,0.02,0.18,1.8
+inception,Billa,0.02,0.17,1.8
+Black Panther,The Dark Knight,0.02,0.32,1.32
+The Dark Knight,Black Panther,0.02,0.06,1.32
+Black Panther,The Lord of the Rings: The Fellowship of the Ring,0.01,0.25,1.43
+The Lord of the Rings: The Fellowship of the Ring,Black Panther,0.01,0.07,1.43
+Braveheart,The Dark Knight,0.01,0.31,1.3
+The Dark Knight,Braveheart,0.01,0.06,1.3
+Casablanca,Pulp Fiction,0.02,0.23,1.31
+Pulp Fiction,Casablanca,0.02,0.11,1.31
+Casablanca,The Dark Knight,0.03,0.34,1.42
+The Dark Knight,Casablanca,0.03,0.12,1.42
+Casablanca,The Intouchables,0.01,0.17,1.27
+The Intouchables,Casablanca,0.01,0.1,1.27
+Casablanca,The Lord of the Rings: The Fellowship of the Ring,0.02,0.22,1.28
+The Lord of the Rings: The Fellowship of the Ring,Casablanca,0.02,0.1,1.28
+Casablanca,The Lord of the Rings: The Return of the King,0.02,0.22,1.28
+The Lord of the Rings: The Return of the King,Casablanca,0.02,0.1,1.28
+Casablanca,The Pianist,0.01,0.15,1.54
+The Pianist,Casablanca,0.01,0.12,1.54
+Casablanca,The Shawshank Redemption,0.01,0.14,1.62
+The Shawshank Redemption,Casablanca,0.01,0.13,1.62
+Casablanca,The Silence of the Lambs,0.01,0.17,1.02
+The Silence of the Lambs,Casablanca,0.01,0.08,1.02
+Casablanca,Whiplash,0.01,0.17,1.32
+Whiplash,Casablanca,0.01,0.11,1.32
+Comedy nights with Kapil,Pulp Fiction,0.01,0.18,1.02
+Pulp Fiction,Comedy nights with Kapil,0.01,0.07,1.02
+Comedy nights with Kapil,The Dark Knight,0.03,0.42,1.75
+The Dark Knight,Comedy nights with Kapil,0.03,0.12,1.75
+Comedy nights with Kapil,The Intouchables,0.02,0.26,2.0
+The Intouchables,Comedy nights with Kapil,0.02,0.13,2.0
+Comedy nights with Kapil,The Lord of the Rings: The Fellowship of the Ring,0.02,0.35,2.0
+The Lord of the Rings: The Fellowship of the Ring,Comedy nights with Kapil,0.02,0.13,2.0
+Comedy nights with Kapil,The Pianist,0.01,0.16,1.72
+The Pianist,Comedy nights with Kapil,0.01,0.11,1.72
+Comedy nights with Kapil,The Silence of the Lambs,0.02,0.25,1.52
+The Silence of the Lambs,Comedy nights with Kapil,0.02,0.1,1.52
+Comedy nights with Kapil,inception,0.01,0.22,2.18
+inception,Comedy nights with Kapil,0.01,0.14,2.18
+Harry Potter 2,Pulp Fiction,0.01,0.14,0.78
+Pulp Fiction,Harry Potter 2,0.01,0.06,0.78
+Harry Potter 2,The Dark Knight,0.02,0.22,0.91
+The Dark Knight,Harry Potter 2,0.02,0.07,0.91
+Harry Potter 2,The Lord of the Rings: The Fellowship of the Ring,0.01,0.18,1.02
+The Lord of the Rings: The Fellowship of the Ring,Harry Potter 2,0.01,0.08,1.02
+Harry Potter 2,The Lord of the Rings: The Return of the King,0.02,0.21,1.21
+The Lord of the Rings: The Return of the King,Harry Potter 2,0.02,0.1,1.21
+Harry Potter 2,The Silence of the Lambs,0.02,0.22,1.36
+The Silence of the Lambs,Harry Potter 2,0.02,0.11,1.36
+Interstellar,Pulp Fiction,0.01,0.25,1.42
+Pulp Fiction,Interstellar,0.01,0.07,1.42
+Interstellar,The Dark Knight,0.02,0.35,1.45
+The Dark Knight,Interstellar,0.02,0.07,1.45
+Interstellar,The Lord of the Rings: The Fellowship of the Ring,0.02,0.33,1.89
+The Lord of the Rings: The Fellowship of the Ring,Interstellar,0.02,0.09,1.89
+Interstellar,inception,0.02,0.32,3.26
+inception,Interstellar,0.02,0.16,3.26
+It's a Wonderful Life,The Dark Knight,0.02,0.33,1.39
+The Dark Knight,It's a Wonderful Life,0.02,0.07,1.39
+It's a Wonderful Life,The Lord of the Rings: The Fellowship of the Ring,0.02,0.32,1.8
+The Lord of the Rings: The Fellowship of the Ring,It's a Wonderful Life,0.02,0.1,1.8
+It's a Wonderful Life,The Lord of the Rings: The Return of the King,0.01,0.2,1.16
+The Lord of the Rings: The Return of the King,It's a Wonderful Life,0.01,0.06,1.16
+It's a Wonderful Life,The Silence of the Lambs,0.01,0.21,1.27
+The Silence of the Lambs,It's a Wonderful Life,0.01,0.07,1.27
+It's a Wonderful Life,inception,0.01,0.22,2.19
+inception,It's a Wonderful Life,0.01,0.12,2.19
+Once Upon a Time in America,The Dark Knight,0.01,0.4,1.67
+The Dark Knight,Once Upon a Time in America,0.01,0.04,1.67
+Once Upon a Time in the West,The Dark Knight,0.02,0.4,1.68
+The Dark Knight,Once Upon a Time in the West,0.02,0.07,1.68
+Once Upon a Time in the West,The Lord of the Rings: The Fellowship of the Ring,0.01,0.32,1.82
+The Lord of the Rings: The Fellowship of the Ring,Once Upon a Time in the West,0.01,0.08,1.82
+Once Upon a Time in the West,The Silence of the Lambs,0.01,0.25,1.53
+The Silence of the Lambs,Once Upon a Time in the West,0.01,0.07,1.53
+Parasite,The Silence of the Lambs,0.01,0.25,1.51
+The Silence of the Lambs,Parasite,0.01,0.07,1.51
+Prision Break,Pulp Fiction,0.01,0.24,1.33
+Pulp Fiction,Prision Break,0.01,0.08,1.33
+Prision Break,The Dark Knight,0.02,0.38,1.59
+The Dark Knight,Prision Break,0.02,0.1,1.59
+Prision Break,The Intouchables,0.01,0.25,1.9
+The Intouchables,Prision Break,0.01,0.11,1.9
+Prision Break,The Lord of the Rings: The Fellowship of the Ring,0.02,0.29,1.64
+The Lord of the Rings: The Fellowship of the Ring,Prision Break,0.02,0.1,1.64
+Prision Break,The Lord of the Rings: The Return of the King,0.01,0.18,1.07
+The Lord of the Rings: The Return of the King,Prision Break,0.01,0.06,1.07
+Prision Break,The Silence of the Lambs,0.01,0.24,1.49
+The Silence of the Lambs,Prision Break,0.01,0.09,1.49
+Prision Break,Whiplash,0.01,0.2,1.5
+Whiplash,Prision Break,0.01,0.09,1.5
+Pulp Fiction,The Dark Knight,0.05,0.29,1.19
+The Dark Knight,Pulp Fiction,0.05,0.21,1.19
+Pulp Fiction,The Departed,0.01,0.07,1.28
+The Departed,Pulp Fiction,0.01,0.23,1.28
+Pulp Fiction,The Godfather: Part II,0.02,0.11,1.73
+The Godfather: Part II,Pulp Fiction,0.02,0.31,1.73
+Pulp Fiction,"The Good, the Bad and the Ugly",0.01,0.06,0.73
+"The Good, the Bad and the Ugly",Pulp Fiction,0.01,0.13,0.73
+Pulp Fiction,The Intouchables,0.03,0.17,1.32
+The Intouchables,Pulp Fiction,0.03,0.24,1.32
+Pulp Fiction,The Lion King,0.01,0.07,1.0
+The Lion King,Pulp Fiction,0.01,0.18,1.0
+Pulp Fiction,The Lord of the Rings: The Fellowship of the Ring,0.04,0.2,1.17
+The Lord of the Rings: The Fellowship of the Ring,Pulp Fiction,0.04,0.21,1.17
+Pulp Fiction,The Lord of the Rings: The Return of the King,0.04,0.2,1.19
+The Lord of the Rings: The Return of the King,Pulp Fiction,0.04,0.21,1.19
+Pulp Fiction,The Lord of the rings,0.01,0.08,1.11
+The Lord of the rings,Pulp Fiction,0.01,0.2,1.11
+Pulp Fiction,The Pianist,0.02,0.12,1.28
+The Pianist,Pulp Fiction,0.02,0.23,1.28
+Pulp Fiction,The Shawshank Redemption,0.03,0.16,1.85
+The Shawshank Redemption,Pulp Fiction,0.03,0.33,1.85
+Pulp Fiction,The Silence of the Lambs,0.03,0.19,1.13
+The Silence of the Lambs,Pulp Fiction,0.03,0.2,1.13
+Pulp Fiction,Whiplash,0.03,0.14,1.07
+Whiplash,Pulp Fiction,0.03,0.19,1.07
+Pulp Fiction,inception,0.02,0.11,1.14
+inception,Pulp Fiction,0.02,0.2,1.14
+Pulp Fiction,whole wheat Star Wars: Episode V - The Empire Strikes Back,0.01,0.06,1.04
+whole wheat Star Wars: Episode V - The Empire Strikes Back,Pulp Fiction,0.01,0.19,1.04
+Schindler's List,The Dark Knight,0.02,0.46,1.91
+The Dark Knight,Schindler's List,0.02,0.1,1.91
+Schindler's List,The Intouchables,0.02,0.3,2.33
+The Intouchables,Schindler's List,0.02,0.12,2.33
+Schindler's List,The Lord of the Rings: The Fellowship of the Ring,0.01,0.28,1.61
+The Lord of the Rings: The Fellowship of the Ring,Schindler's List,0.01,0.08,1.61
+Schindler's List,The Silence of the Lambs,0.01,0.2,1.23
+The Silence of the Lambs,Schindler's List,0.01,0.06,1.23
+Se7en,The Dark Knight,0.01,0.35,1.45
+The Dark Knight,Se7en,0.01,0.05,1.45
+The Dark Knight,The Departed,0.02,0.08,1.65
+The Departed,The Dark Knight,0.02,0.39,1.65
+The Dark Knight,The Godfather: Part II,0.02,0.08,1.28
+The Godfather: Part II,The Dark Knight,0.02,0.31,1.28
+The Dark Knight,The Intouchables,0.05,0.2,1.55
+The Intouchables,The Dark Knight,0.05,0.37,1.55
+The Dark Knight,The Lion King,0.02,0.1,1.49
+The Lion King,The Dark Knight,0.02,0.36,1.49
+The Dark Knight,The Lord of the Rings: The Fellowship of the Ring,0.06,0.25,1.43
+The Lord of the Rings: The Fellowship of the Ring,The Dark Knight,0.06,0.34,1.43
+The Dark Knight,The Lord of the Rings: The Return of the King,0.03,0.14,0.83
+The Lord of the Rings: The Return of the King,The Dark Knight,0.03,0.2,0.83
+The Dark Knight,The Lord of the Rings: The Two Towers,0.01,0.05,1.63
+The Lord of the Rings: The Two Towers,The Dark Knight,0.01,0.39,1.63
+The Dark Knight,The Lord of the rings,0.02,0.1,1.38
+The Lord of the rings,The Dark Knight,0.02,0.33,1.38
+The Dark Knight,The Pianist,0.03,0.14,1.49
+The Pianist,The Dark Knight,0.03,0.36,1.49
+The Dark Knight,The Shawshank Redemption,0.02,0.1,1.17
+The Shawshank Redemption,The Dark Knight,0.02,0.28,1.17
+The Dark Knight,The Silence of the Lambs,0.05,0.22,1.35
+The Silence of the Lambs,The Dark Knight,0.05,0.32,1.35
+The Dark Knight,Whiplash,0.03,0.13,0.98
+Whiplash,The Dark Knight,0.03,0.23,0.98
+The Dark Knight,inception,0.04,0.17,1.75
+inception,The Dark Knight,0.04,0.42,1.75
+The Dark Knight,whole wheat Star Wars: Episode V - The Empire Strikes Back,0.02,0.08,1.44
+whole wheat Star Wars: Episode V - The Empire Strikes Back,The Dark Knight,0.02,0.34,1.44
+The Departed,The Intouchables,0.01,0.22,1.73
+The Intouchables,The Departed,0.01,0.09,1.73
+The Departed,The Lord of the Rings: The Fellowship of the Ring,0.02,0.31,1.78
+The Lord of the Rings: The Fellowship of the Ring,The Departed,0.02,0.09,1.78
+The Departed,The Silence of the Lambs,0.01,0.27,1.62
+The Silence of the Lambs,The Departed,0.01,0.08,1.62
+The Godfather: Part II,The Intouchables,0.01,0.18,1.4
+The Intouchables,The Godfather: Part II,0.01,0.09,1.4
+The Godfather: Part II,The Lord of the Rings: The Fellowship of the Ring,0.02,0.26,1.51
+The Lord of the Rings: The Fellowship of the Ring,The Godfather: Part II,0.02,0.09,1.51
+The Godfather: Part II,The Lord of the Rings: The Return of the King,0.01,0.17,1.0
+The Lord of the Rings: The Return of the King,The Godfather: Part II,0.01,0.06,1.0
+The Godfather: Part II,The Shawshank Redemption,0.01,0.17,1.96
+The Shawshank Redemption,The Godfather: Part II,0.01,0.12,1.96
+The Godfather: Part II,The Silence of the Lambs,0.01,0.18,1.11
+The Silence of the Lambs,The Godfather: Part II,0.01,0.07,1.11
+The Godfather: Part II,Whiplash,0.01,0.19,1.44
+Whiplash,The Godfather: Part II,0.01,0.09,1.44
+"The Good, the Bad and the Ugly",The Lord of the Rings: The Return of the King,0.01,0.17,0.97
+The Lord of the Rings: The Return of the King,"The Good, the Bad and the Ugly",0.01,0.08,0.97
+"The Good, the Bad and the Ugly",The Silence of the Lambs,0.01,0.13,0.79
+The Silence of the Lambs,"The Good, the Bad and the Ugly",0.01,0.06,0.79
+"The Good, the Bad and the Ugly",Whiplash,0.01,0.15,1.13
+Whiplash,"The Good, the Bad and the Ugly",0.01,0.09,1.13
+The Intouchables,The Lion King,0.01,0.11,1.58
+The Lion King,The Intouchables,0.01,0.2,1.58
+The Intouchables,The Lord of the Rings: The Fellowship of the Ring,0.04,0.27,1.57
+The Lord of the Rings: The Fellowship of the Ring,The Intouchables,0.04,0.2,1.57
+The Intouchables,The Lord of the Rings: The Return of the King,0.02,0.18,1.07
+The Lord of the Rings: The Return of the King,The Intouchables,0.02,0.14,1.07
+The Intouchables,The Lord of the rings,0.02,0.14,1.9
+The Lord of the rings,The Intouchables,0.02,0.25,1.9
+The Intouchables,The Pianist,0.02,0.13,1.34
+The Pianist,The Intouchables,0.02,0.17,1.34
+The Intouchables,The Shawshank Redemption,0.02,0.14,1.58
+The Shawshank Redemption,The Intouchables,0.02,0.21,1.58
+The Intouchables,The Silence of the Lambs,0.03,0.25,1.51
+The Silence of the Lambs,The Intouchables,0.03,0.2,1.51
+The Intouchables,Whiplash,0.02,0.14,1.03
+Whiplash,The Intouchables,0.02,0.13,1.03
+The Intouchables,inception,0.02,0.17,1.73
+inception,The Intouchables,0.02,0.22,1.73
+The Intouchables,whole wheat Star Wars: Episode V - The Empire Strikes Back,0.01,0.09,1.56
+whole wheat Star Wars: Episode V - The Empire Strikes Back,The Intouchables,0.01,0.2,1.56
+The Lion King,The Lord of the Rings: The Fellowship of the Ring,0.02,0.31,1.75
+The Lord of the Rings: The Fellowship of the Ring,The Lion King,0.02,0.12,1.75
+The Lion King,The Lord of the Rings: The Return of the King,0.01,0.18,1.02
+The Lord of the Rings: The Return of the King,The Lion King,0.01,0.07,1.02
+The Lion King,The Lord of the rings,0.01,0.16,2.28
+The Lord of the rings,The Lion King,0.01,0.16,2.28
+The Lion King,The Silence of the Lambs,0.01,0.2,1.24
+The Silence of the Lambs,The Lion King,0.01,0.09,1.24
+The Lion King,Whiplash,0.01,0.18,1.36
+Whiplash,The Lion King,0.01,0.09,1.36
+The Lion King,inception,0.01,0.17,1.74
+inception,The Lion King,0.01,0.12,1.74
+The Lord of the Rings: The Fellowship of the Ring,The Lord of the Rings: The Return of the King,0.03,0.16,0.93
+The Lord of the Rings: The Return of the King,The Lord of the Rings: The Fellowship of the Ring,0.03,0.16,0.93
+The Lord of the Rings: The Fellowship of the Ring,The Lord of the Rings: The Two Towers,0.01,0.06,2.09
+The Lord of the Rings: The Two Towers,The Lord of the Rings: The Fellowship of the Ring,0.01,0.36,2.09
+The Lord of the Rings: The Fellowship of the Ring,The Lord of the rings,0.02,0.12,1.7
+The Lord of the rings,The Lord of the Rings: The Fellowship of the Ring,0.02,0.3,1.7
+The Lord of the Rings: The Fellowship of the Ring,The Pianist,0.03,0.14,1.52
+The Pianist,The Lord of the Rings: The Fellowship of the Ring,0.03,0.27,1.52
+The Lord of the Rings: The Fellowship of the Ring,The Shawshank Redemption,0.02,0.12,1.41
+The Shawshank Redemption,The Lord of the Rings: The Fellowship of the Ring,0.02,0.25,1.41
+The Lord of the Rings: The Fellowship of the Ring,The Silence of the Lambs,0.04,0.23,1.37
+The Silence of the Lambs,The Lord of the Rings: The Fellowship of the Ring,0.04,0.24,1.37
+The Lord of the Rings: The Fellowship of the Ring,Whiplash,0.03,0.15,1.15
+Whiplash,The Lord of the Rings: The Fellowship of the Ring,0.03,0.2,1.15
+The Lord of the Rings: The Fellowship of the Ring,inception,0.04,0.23,2.29
+inception,The Lord of the Rings: The Fellowship of the Ring,0.04,0.4,2.29
+The Lord of the Rings: The Fellowship of the Ring,whole wheat Star Wars: Episode V - The Empire Strikes Back,0.01,0.08,1.38
+whole wheat Star Wars: Episode V - The Empire Strikes Back,The Lord of the Rings: The Fellowship of the Ring,0.01,0.24,1.38
+The Lord of the Rings: The Return of the King,The Lord of the rings,0.01,0.06,0.82
+The Lord of the rings,The Lord of the Rings: The Return of the King,0.01,0.14,0.82
+The Lord of the Rings: The Return of the King,The Pianist,0.02,0.12,1.24
+The Pianist,The Lord of the Rings: The Return of the King,0.02,0.21,1.24
+The Lord of the Rings: The Return of the King,The Shawshank Redemption,0.02,0.13,1.47
+The Shawshank Redemption,The Lord of the Rings: The Return of the King,0.02,0.25,1.47
+The Lord of the Rings: The Return of the King,The Silence of the Lambs,0.03,0.2,1.23
+The Silence of the Lambs,The Lord of the Rings: The Return of the King,0.03,0.21,1.23
+The Lord of the Rings: The Return of the King,Whiplash,0.03,0.17,1.26
+Whiplash,The Lord of the Rings: The Return of the King,0.03,0.22,1.26
+The Lord of the Rings: The Return of the King,inception,0.01,0.08,0.82
+inception,The Lord of the Rings: The Return of the King,0.01,0.14,0.82
+The Lord of the Rings: The Return of the King,whole wheat Star Wars: Episode V - The Empire Strikes Back,0.01,0.06,1.05
+whole wheat Star Wars: Episode V - The Empire Strikes Back,The Lord of the Rings: The Return of the King,0.01,0.18,1.05
+The Lord of the rings,The Pianist,0.01,0.15,1.55
+The Pianist,The Lord of the rings,0.01,0.11,1.55
+The Lord of the rings,The Silence of the Lambs,0.02,0.25,1.53
+The Silence of the Lambs,The Lord of the rings,0.02,0.11,1.53
+The Lord of the rings,Whiplash,0.01,0.16,1.2
+Whiplash,The Lord of the rings,0.01,0.09,1.2
+The Lord of the rings,inception,0.01,0.16,1.63
+inception,The Lord of the rings,0.01,0.12,1.63
+The Pianist,The Shawshank Redemption,0.01,0.11,1.25
+The Shawshank Redemption,The Pianist,0.01,0.12,1.25
+The Pianist,The Silence of the Lambs,0.02,0.21,1.27
+The Silence of the Lambs,The Pianist,0.02,0.12,1.27
+The Pianist,Whiplash,0.02,0.17,1.31
+Whiplash,The Pianist,0.02,0.12,1.31
+The Pianist,inception,0.01,0.15,1.55
+inception,The Pianist,0.01,0.15,1.55
+The Shawshank Redemption,The Silence of the Lambs,0.02,0.2,1.19
+The Silence of the Lambs,The Shawshank Redemption,0.02,0.1,1.19
+The Shawshank Redemption,Whiplash,0.02,0.2,1.52
+Whiplash,The Shawshank Redemption,0.02,0.13,1.52
+The Shawshank Redemption,inception,0.01,0.14,1.4
+inception,The Shawshank Redemption,0.01,0.12,1.4
+The Silence of the Lambs,Whiplash,0.02,0.14,1.08
+Whiplash,The Silence of the Lambs,0.02,0.18,1.08
+The Silence of the Lambs,inception,0.02,0.14,1.43
+inception,The Silence of the Lambs,0.02,0.24,1.43
+The Silence of the Lambs,whole wheat Star Wars: Episode V - The Empire Strikes Back,0.01,0.07,1.25
+whole wheat Star Wars: Episode V - The Empire Strikes Back,The Silence of the Lambs,0.01,0.21,1.25
+Whiplash,inception,0.01,0.11,1.14
+inception,Whiplash,0.01,0.15,1.14
+Billa,"The Dark Knight,The Intouchables",0.01,0.12,2.41
+The Dark Knight,"Billa,The Intouchables",0.01,0.05,1.96
+The Intouchables,"The Dark Knight,Billa",0.01,0.09,2.39
+"The Dark Knight,Billa",The Intouchables,0.01,0.31,2.39
+"Billa,The Intouchables",The Dark Knight,0.01,0.47,1.96
+"The Dark Knight,The Intouchables",Billa,0.01,0.23,2.41
+Billa,"The Lord of the Rings: The Fellowship of the Ring,The Dark Knight",0.01,0.13,2.1
+The Dark Knight,"The Lord of the Rings: The Fellowship of the Ring,Billa",0.01,0.05,1.8
+The Lord of the Rings: The Fellowship of the Ring,"The Dark Knight,Billa",0.01,0.07,1.92
+"The Dark Knight,Billa",The Lord of the Rings: The Fellowship of the Ring,0.01,0.34,1.92
+"The Lord of the Rings: The Fellowship of the Ring,Billa",The Dark Knight,0.01,0.43,1.8
+"The Lord of the Rings: The Fellowship of the Ring,The Dark Knight",Billa,0.01,0.2,2.1
+Comedy nights with Kapil,"The Lord of the Rings: The Fellowship of the Ring,The Dark Knight",0.01,0.16,2.61
+The Dark Knight,"The Lord of the Rings: The Fellowship of the Ring,Comedy nights with Kapil",0.01,0.04,1.87
+The Lord of the Rings: The Fellowship of the Ring,"The Dark Knight,Comedy nights with Kapil",0.01,0.06,2.14
+"The Dark Knight,Comedy nights with Kapil",The Lord of the Rings: The Fellowship of the Ring,0.01,0.37,2.14
+"The Lord of the Rings: The Fellowship of the Ring,Comedy nights with Kapil",The Dark Knight,0.01,0.45,1.87
+"The Lord of the Rings: The Fellowship of the Ring,The Dark Knight",Comedy nights with Kapil,0.01,0.17,2.61
+Pulp Fiction,"The Dark Knight,The Intouchables",0.01,0.07,1.52
+The Dark Knight,"Pulp Fiction,The Intouchables",0.01,0.05,1.78
+The Intouchables,"Pulp Fiction,The Dark Knight",0.01,0.1,1.98
+"Pulp Fiction,The Dark Knight",The Intouchables,0.01,0.26,1.98
+"Pulp Fiction,The Intouchables",The Dark Knight,0.01,0.43,1.78
+"The Dark Knight,The Intouchables",Pulp Fiction,0.01,0.27,1.52
+Pulp Fiction,"The Lord of the Rings: The Fellowship of the Ring,The Dark Knight",0.01,0.08,1.34
+The Dark Knight,"The Lord of the Rings: The Fellowship of the Ring,Pulp Fiction",0.01,0.06,1.63
+The Lord of the Rings: The Fellowship of the Ring,"Pulp Fiction,The Dark Knight",0.01,0.08,1.6
+"Pulp Fiction,The Dark Knight",The Lord of the Rings: The Fellowship of the Ring,0.01,0.28,1.6
+"The Lord of the Rings: The Fellowship of the Ring,Pulp Fiction",The Dark Knight,0.01,0.39,1.63
+"The Lord of the Rings: The Fellowship of the Ring,The Dark Knight",Pulp Fiction,0.01,0.24,1.34
+Pulp Fiction,"The Silence of the Lambs,The Dark Knight",0.01,0.08,1.43
+The Dark Knight,"The Silence of the Lambs,Pulp Fiction",0.01,0.06,1.7
+The Silence of the Lambs,"Pulp Fiction,The Dark Knight",0.01,0.08,1.61
+"Pulp Fiction,The Dark Knight",The Silence of the Lambs,0.01,0.26,1.61
+"The Silence of the Lambs,Pulp Fiction",The Dark Knight,0.01,0.41,1.7
+"The Silence of the Lambs,The Dark Knight",Pulp Fiction,0.01,0.26,1.43
+Pulp Fiction,"The Dark Knight,inception",0.01,0.06,1.38
+The Dark Knight,"Pulp Fiction,inception",0.01,0.04,2.12
+inception,"Pulp Fiction,The Dark Knight",0.01,0.1,2.02
+"Pulp Fiction,The Dark Knight",inception,0.01,0.2,2.02
+"Pulp Fiction,inception",The Dark Knight,0.01,0.51,2.12
+"The Dark Knight,inception",Pulp Fiction,0.01,0.25,1.38
+Pulp Fiction,"The Silence of the Lambs,The Lord of the Rings: The Fellowship of the Ring",0.01,0.06,1.5
+The Lord of the Rings: The Fellowship of the Ring,"The Silence of the Lambs,Pulp Fiction",0.01,0.06,1.81
+The Silence of the Lambs,"The Lord of the Rings: The Fellowship of the Ring,Pulp Fiction",0.01,0.06,1.75
+"The Lord of the Rings: The Fellowship of the Ring,Pulp Fiction",The Silence of the Lambs,0.01,0.29,1.75
+"The Silence of the Lambs,Pulp Fiction",The Lord of the Rings: The Fellowship of the Ring,0.01,0.32,1.81
+"The Silence of the Lambs,The Lord of the Rings: The Fellowship of the Ring",Pulp Fiction,0.01,0.27,1.5
+The Dark Knight,"The Lord of the Rings: The Fellowship of the Ring,The Intouchables",0.02,0.07,1.86
+The Intouchables,"The Lord of the Rings: The Fellowship of the Ring,The Dark Knight",0.02,0.12,2.03
+The Lord of the Rings: The Fellowship of the Ring,"The Dark Knight,The Intouchables",0.02,0.09,1.88
+"The Dark Knight,The Intouchables",The Lord of the Rings: The Fellowship of the Ring,0.02,0.33,1.88
+"The Lord of the Rings: The Fellowship of the Ring,The Dark Knight",The Intouchables,0.02,0.26,2.03
+"The Lord of the Rings: The Fellowship of the Ring,The Intouchables",The Dark Knight,0.02,0.44,1.86
+The Dark Knight,"The Silence of the Lambs,The Intouchables",0.01,0.06,1.82
+The Intouchables,"The Silence of the Lambs,The Dark Knight",0.01,0.11,2.05
+The Silence of the Lambs,"The Dark Knight,The Intouchables",0.01,0.09,1.78
+"The Dark Knight,The Intouchables",The Silence of the Lambs,0.01,0.29,1.78
+"The Silence of the Lambs,The Dark Knight",The Intouchables,0.01,0.27,2.05
+"The Silence of the Lambs,The Intouchables",The Dark Knight,0.01,0.44,1.82
+The Dark Knight,"The Intouchables,inception",0.01,0.05,2.1
+The Intouchables,"The Dark Knight,inception",0.01,0.09,2.08
+inception,"The Dark Knight,The Intouchables",0.01,0.11,2.34
+"The Dark Knight,The Intouchables",inception,0.01,0.23,2.34
+"The Dark Knight,inception",The Intouchables,0.01,0.27,2.08
+"The Intouchables,inception",The Dark Knight,0.01,0.5,2.1
+The Dark Knight,"The Lord of the Rings: The Return of the King,The Lord of the Rings: The Fellowship of the Ring",0.01,0.04,1.54
+The Lord of the Rings: The Fellowship of the Ring,"The Lord of the Rings: The Return of the King,The Dark Knight",0.01,0.06,1.72
+The Lord of the Rings: The Return of the King,"The Lord of the Rings: The Fellowship of the Ring,The Dark Knight",0.01,0.06,0.99
+"The Lord of the Rings: The Fellowship of the Ring,The Dark Knight",The Lord of the Rings: The Return of the King,0.01,0.17,0.99
+"The Lord of the Rings: The Return of the King,The Dark Knight",The Lord of the Rings: The Fellowship of the Ring,0.01,0.3,1.72
+"The Lord of the Rings: The Return of the King,The Lord of the Rings: The Fellowship of the Ring",The Dark Knight,0.01,0.37,1.54
+The Dark Knight,"The Pianist,The Lord of the Rings: The Fellowship of the Ring",0.01,0.05,1.9
+The Lord of the Rings: The Fellowship of the Ring,"The Pianist,The Dark Knight",0.01,0.07,1.94
+The Pianist,"The Lord of the Rings: The Fellowship of the Ring,The Dark Knight",0.01,0.12,2.02
+"The Lord of the Rings: The Fellowship of the Ring,The Dark Knight",The Pianist,0.01,0.19,2.02
+"The Pianist,The Dark Knight",The Lord of the Rings: The Fellowship of the Ring,0.01,0.34,1.94
+"The Pianist,The Lord of the Rings: The Fellowship of the Ring",The Dark Knight,0.01,0.46,1.9
+The Dark Knight,"The Silence of the Lambs,The Lord of the Rings: The Fellowship of the Ring",0.02,0.07,1.69
+The Lord of the Rings: The Fellowship of the Ring,"The Silence of the Lambs,The Dark Knight",0.02,0.09,1.72
+The Silence of the Lambs,"The Lord of the Rings: The Fellowship of the Ring,The Dark Knight",0.02,0.1,1.62
+"The Lord of the Rings: The Fellowship of the Ring,The Dark Knight",The Silence of the Lambs,0.02,0.27,1.62
+"The Silence of the Lambs,The Dark Knight",The Lord of the Rings: The Fellowship of the Ring,0.02,0.3,1.72
+"The Silence of the Lambs,The Lord of the Rings: The Fellowship of the Ring",The Dark Knight,0.02,0.4,1.69
+The Dark Knight,"The Lord of the Rings: The Fellowship of the Ring,inception",0.02,0.07,1.82
+The Lord of the Rings: The Fellowship of the Ring,"The Dark Knight,inception",0.02,0.1,2.39
+inception,"The Lord of the Rings: The Fellowship of the Ring,The Dark Knight",0.02,0.17,2.9
+"The Lord of the Rings: The Fellowship of the Ring,The Dark Knight",inception,0.02,0.29,2.9
+"The Dark Knight,inception",The Lord of the Rings: The Fellowship of the Ring,0.02,0.42,2.39
+"The Lord of the Rings: The Fellowship of the Ring,inception",The Dark Knight,0.02,0.44,1.82
+The Dark Knight,"The Silence of the Lambs,inception",0.01,0.05,1.98
+The Silence of the Lambs,"The Dark Knight,inception",0.01,0.07,1.62
+inception,"The Silence of the Lambs,The Dark Knight",0.01,0.11,2.11
+"The Silence of the Lambs,The Dark Knight",inception,0.01,0.21,2.11
+"The Dark Knight,inception",The Silence of the Lambs,0.01,0.27,1.62
+"The Silence of the Lambs,inception",The Dark Knight,0.01,0.47,1.98
+The Intouchables,"The Silence of the Lambs,The Lord of the Rings: The Fellowship of the Ring",0.01,0.08,2.15
+The Lord of the Rings: The Fellowship of the Ring,"The Silence of the Lambs,The Intouchables",0.01,0.06,1.95
+The Silence of the Lambs,"The Lord of the Rings: The Fellowship of the Ring,The Intouchables",0.01,0.07,1.87
+"The Lord of the Rings: The Fellowship of the Ring,The Intouchables",The Silence of the Lambs,0.01,0.31,1.87
+"The Silence of the Lambs,The Intouchables",The Lord of the Rings: The Fellowship of the Ring,0.01,0.34,1.95
+"The Silence of the Lambs,The Lord of the Rings: The Fellowship of the Ring",The Intouchables,0.01,0.28,2.15

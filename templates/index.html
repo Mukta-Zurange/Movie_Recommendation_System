@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Recommendation</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial';
+            background-image: url("/static/bg2.jpg");
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            color: white;
+        }
+
+        .overlay {
+            background: rgba(0,0,0,0.5);
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            justify-content: flex-start;
+			padding-top: 50px;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        h1 {
+            font-size: 50px;
+            margin-bottom: 15px;
+            font-family: 'Calibri';
+            letter-spacing: 2px;
+            text-shadow: 3px 3px 10px black;
+        }
+
+        p {
+            font-size: 18px;
+            margin-bottom: 25px;
+            text-shadow: 2px 2px 8px black;
+        }
+
+        select, input {
+            padding: 14px;
+            width: 350px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            outline: none;
+			
+        }
+
+        button {
+            padding: 14px 30px;
+            border: none;
+            border-radius: 8px;
+            background: red;
+            color: white;
+            font-size: 18px;
+            margin-top: 20px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #b30000;
+            transform: scale(1.05);
+        }
+
+        .option-buttons {
+            margin-bottom: 20px;
+        }
+		
+		select {
+            background: rgba(128,128,128,0.8);
+            color: white;
+        }
+
+        .option-buttons button {
+            background: rgba(255,204,204,0.4);
+            padding: 12px 25px;
+            margin: 10px;
+            border-radius: 8px;
+            font-size: 18px;
+            color: white;
+            cursor: pointer;
+            border: 2px solid red;
+        }
+
+        .option-buttons button:hover {
+            background: red;
+        }
+
+        .hidden { display: none; }
+    </style>
+</head>
+
+<body>
+
+<div class="overlay">
+    <h1>🎞️🍿🎥 Movie Recommender</h1>
+    <p>Select a recommendation method</p>
+
+    <div class="option-buttons">
+        <button onclick="showGenre()">Recommend by Genre</button>
+        <button onclick="showPrevious()">Recommend by Previously Watched</button>
+    </div>
+
+    <!-- GENRE FORM -->
+    <form id="genreForm" class="hidden" action="/result" method="POST">
+        <input type="hidden" name="mode" value="genre">
+        <p>Select a Genre:</p>
+        <select name="genre" required>
+            <option value="" disabled selected>Select Genre</option>
+            {% for g in genres %}
+            <option value="{{ g }}">{{ g }}</option>
+            {% endfor %}
+        </select>
+        <br>
+        <button type="submit">Get Recommendations</button>
+    </form>
+
+    <!-- PREVIOUS WATCHED FORM -->
+    <form id="previousForm" class="hidden" action="/result" method="POST">
+        <input type="hidden" name="mode" value="previous">
+        <p>Enter Movies You Watched:</p>
+        <input type="text" name="movies" placeholder="Movie name" required>
+        <br>
+        <button type="submit">Get Recommendations</button>
+    </form>
+</div>
+
+<script>
+function showGenre() {
+    document.getElementById('genreForm').classList.remove('hidden');
+    document.getElementById('previousForm').classList.add('hidden');
+}
+function showPrevious() {
+    document.getElementById('previousForm').classList.remove('hidden');
+    document.getElementById('genreForm').classList.add('hidden');
+}
+</script>
+
+</body>
+</html>
